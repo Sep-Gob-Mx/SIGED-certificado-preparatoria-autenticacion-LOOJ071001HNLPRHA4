@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LOOJ071001HNLPRHA4
+LOOJ071001HNLPRHA4
